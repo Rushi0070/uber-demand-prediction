@@ -38,6 +38,8 @@ python src/models/train.py              # trains the model chosen in params.yaml
 pytest tests/test_cross_validation.py   # no-leakage + window-size tests for the splitter
 ```
 
+**4. CI: lint + unit tests on every push.** GitHub Actions runs `ruff check .` (pyflakes + pycodestyle rules) and the cross-validation unit tests on every push. The original model-gate + AWS deployment job runs after it when the `DEPLOY_ENABLED` repository variable is set.
+
 ## Original project
 
 

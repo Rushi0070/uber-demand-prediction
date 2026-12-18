@@ -1,0 +1,7 @@
+# Lint config used by CI (GitHub Actions): pyflakes (F) + pycodestyle errors (E).
+line-length = 120
+extend-exclude = ["docs", "notebooks"]
+
+[lint]
+select = ["E", "F"]
+ignore = ["E501"]   # long lines: formatting, not correctness

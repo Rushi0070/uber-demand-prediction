@@ -3,7 +3,6 @@ import dagshub
 import json
 from mlflow import MlflowClient
 
-import dagshub
 dagshub.init(repo_owner='himanshu1703', repo_name='uber-demand-prediction', mlflow=True)
 
 # set the mlflow tracking uri

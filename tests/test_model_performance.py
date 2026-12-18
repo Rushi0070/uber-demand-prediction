@@ -12,7 +12,6 @@ from sklearn import set_config
 
 set_config(transform_output="pandas")
 
-import dagshub
 dagshub.init(repo_owner='himanshu1703', repo_name='uber-demand-prediction', mlflow=True)
 
 # set the mlflow tracking uri

@@ -9,7 +9,6 @@ from sklearn import set_config
 from sklearn.metrics import mean_absolute_percentage_error
 
 
-import dagshub
 dagshub.init(repo_owner='himanshu1703', repo_name='uber-demand-prediction', mlflow=True)
 
 # set the mlflow tracking uri
