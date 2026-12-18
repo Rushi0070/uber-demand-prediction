@@ -6,4 +6,8 @@ dvc
 dvc[s3]
 pytest
 scikit-learn
-joblib
+joblibxgboost
+pyarrow
+pyshp
+pyproj
+pyyaml

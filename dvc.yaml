@@ -27,11 +27,28 @@ stages:
       - ./data/processed/train.csv
       - ./data/processed/test.csv
 
+  cross_validate:
+    cmd: python ./src/models/cross_validate.py
+    deps:
+      - ./src/models/cross_validate.py
+      - ./src/models/validation.py
+      - ./data/processed/train.csv
+      - ./data/processed/test.csv
+    params:
+      - cross_validate
+      - train.xgboost
+    metrics:
+      - ./reports/cv_results.json:
+          cache: false
+
   train:
     cmd: python ./src/models/train.py
     deps:
       - ./src/models/train.py
+      - ./src/models/validation.py
       - ./data/processed/train.csv
+    params:
+      - train
     outs:
       - ./models/encoder.joblib
       - ./models/model.joblib

@@ -5,3 +5,20 @@ extract_features:
     random_state: 42
   ewma:
     alpha: 0.4
+train:
+  model: xgboost                  # linear_regression | xgboost (xgboost won walk-forward CV, see reports/cv_results.json)
+  xgboost:
+    n_estimators: 600
+    learning_rate: 0.05
+    max_depth: 6
+    subsample: 0.8
+    colsample_bytree: 0.8
+    tree_method: hist
+    random_state: 42
+    n_jobs: -1
+
+cross_validate:
+  models: [linear_regression, xgboost]
+  n_splits: 5
+  train_weeks: 4                  # sliding training window
+  val_weeks: 1                    # each fold validates on the following week

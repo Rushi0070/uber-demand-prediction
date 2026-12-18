@@ -6,3 +6,4 @@ joblib
 streamlit
 dagshub
 mlflow
+xgboost
