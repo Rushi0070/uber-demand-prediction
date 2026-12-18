@@ -3,7 +3,7 @@ uber-demand-prediction
 
 Predicting demand for cabs across New York City for the next 15-minute interval, per region.
 
-Fork of [Himanshu-1703/uber-demand-prediction](https://github.com/Himanshu-1703/uber-demand-prediction) (MIT), extended with XGBoost, walk-forward cross-validation and an ingestion path for TLC's current data release.
+Based on [Himanshu-1703/uber-demand-prediction](https://github.com/Himanshu-1703/uber-demand-prediction) (MIT), extended with XGBoost, walk-forward cross-validation and an ingestion path for TLC's current data release.
 
 ## What I added
 
